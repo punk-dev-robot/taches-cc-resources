@@ -1,20 +1,23 @@
 {
-  "name": "taches-cc-resources",
-  "owner": {
-    "name": "Lex Christopherson",
-    "email": "lex@glittercowboy.com"
-  },
+  "name": "punk-skillz",
   "metadata": {
-    "description": "Curated Claude Code skills and commands for prompt engineering and productivity",
-    "version": "1.0.0"
+    "pluginRoot": "./plugins"
   },
   "plugins": [
     {
-      "name": "taches-cc-resources",
-      "source": "./",
-      "description": "Skills and commands for prompt engineering, MCP servers, subagents, hooks, and productivity workflows",
-      "version": "1.0.0",
-      "strict": true
+      "name": "thinking-models",
+      "source": "./plugins/thinking-models",
+      "description": "Mental models and research methodologies for structured analysis"
+    },
+    {
+      "name": "debugging",
+      "source": "./plugins/debugging",
+      "description": "Expert debugging skill with hypothesis-driven investigation methodology"
+    },
+    {
+      "name": "modern-python",
+      "source": "./plugins/modern-python",
+      "description": "Modern Python best practices with Copier templates. uv, ruff, ty, just, prek."
     }
   ]
 }

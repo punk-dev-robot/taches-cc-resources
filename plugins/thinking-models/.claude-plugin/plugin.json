@@ -1,0 +1,13 @@
+{
+  "name": "thinking-models",
+  "description": "Mental models and research methodologies for structured analysis",
+  "version": "1.0.0",
+  "author": {
+    "name": "Lex Christopherson",
+    "email": "lex@glittercowboy.com"
+  },
+  "homepage": "https://github.com/glittercowboy/taches-cc-resources",
+  "repository": "https://github.com/glittercowboy/taches-cc-resources",
+  "license": "MIT",
+  "keywords": ["thinking-models", "mental-models", "research", "analysis"]
+}
